@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "myRating": 10,
+    "watched": true
+  },
+  {
+    "id": 2,
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": "Action",
+    "myRating": 10,
+    "watched": true
+  },
+  {
+    "id": 4,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": "Drama",
+    "myRating": 10,
+    "watched": true
+  },
+  {
+    "id": 5,
+    "title": "Avatar",
+    "year": 2009,
+    "genre": "Fantasy",
+    "myRating": 8,
+    "watched": false
+  },
+  {
+    "id": 6,
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": 7,
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": "Action",
+    "myRating": 8,
+    "watched": false
+  },
+  {
+    "id": 8,
+    "title": "Titanic",
+    "year": 1997,
+    "genre": "Romance",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": "b800d746-98eb-4a57-b27b-2b3075d252da",
+    "title": "Joker",
+    "year": 2019,
+    "genre": "Drama",
+    "myRating": 8,
+    "watched": true
+  },
+  {
+    "id": "977d9b4d-0bb0-46f0-9fad-05f3f5ec750e",
+    "title": "Joker",
+    "year": 2019,
+    "genre": "Drama",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": "1fd39ebe-e6df-4889-9125-ee2aae77c6ed",
+    "title": "Joker",
+    "year": 2019,
+    "genre": "Drama",
+    "myRating": 9,
+    "watched": true
+  },
+  {
+    "id": "61aedfb1-548b-4940-a14d-228e95f6658d",
+    "title": "Joker",
+    "year": 2019,
+    "genre": "Drama",
+    "myRating": 9,
+    "watched": true
+  }
+]

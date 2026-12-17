@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Watchlist</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">Choose your movies</p>
+      <h1>Movie Watchlist</h1>
+      <p class="subtitle">Keep track of the movies you love and the ones you want to watch</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <div>
+        <h2>Your movies</h2>
+        <p id="movie-count" class="muted">Loading movies...</p>
+      </div>
+      <label class="filter-label">
+        Filter by genre
+        <select id="genre-filter">
+          <option value="">All genres</option>
+        </select>
+      </label>
+    </section>
+
+    <p id="message" class="message" role="status"></p>
+    <section id="movie-list" class="movie-grid" aria-live="polite"></section>
+
+    <section class="form-section">
+      <h2>Add a movie</h2>
+      <form id="movie-form">
+        <div class="form-grid">
+          <label>Movie title
+            <input name="title" type="text" placeholder="For example, The Matrix" required>
+          </label>
+          <label>Release year
+            <input name="year" type="number" min="1888" required>
+          </label>
+          <label>Genre
+            <input name="genre" type="text" placeholder="For example, Sci-Fi" required>
+          </label>
+          <label>My rating (1–10)
+            <input name="myRating" type="number" min="1" max="10" step="0.1" value="8" required>
+          </label>
+          <label class="checkbox-label">
+            <input name="watched" type="checkbox">
+            I have watched this movie
+          </label>
+        </div>
+        <button type="submit">Add movie</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>Movie Watchlist · Magzhan</footer>
+</body>
+</html>
